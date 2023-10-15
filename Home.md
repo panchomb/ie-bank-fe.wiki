@@ -2,19 +2,21 @@
 
 ## Table of Contents
 
+## Table of Contents
+
 1. [Introduction](#1-introduction)
 2. [Constraints](#2-constraints)
 3. [General System Description](#3-general-system-description)
-    a. [System](#a-system)
-    b. [System Architecture Design](#b-system-architecture-design)
-    c. [Release Strategy & Environments Design](#c-release-strategy--environments-design)
+    - [System](#a-system)
+    - [System Architecture Design](#b-system-architecture-design)
+    - [Release Strategy & Environments Design](#c-release-strategy--environments-design)
 4. [Functional Requirements](#4-functional-requirements)
 5. [Interface Requirements](#5-interface-requirements)
 6. [Non-functional Requirements](#6-non-functional-requirements)
-    a. [System Maintenance and Support](#a-system-maintenance-and-support)
+    - [System Maintenance and Support](#a-system-maintenance-and-support)
 7. [Software Quality Assurance (SQA) Requirements](#7-software-quality-assurance-sqa-requirements)
-    a. [Test Plan](#a-test-plan)
-    b. [Test Case Descriptions](#b-test-case-descriptions)
+    - [Test Plan](#a-test-plan)
+    - [Test Case Descriptions](#b-test-case-descriptions)
 
 
 ## 1. Introduction
