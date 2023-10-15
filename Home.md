@@ -109,11 +109,7 @@ Regarding Application Programming Interfaces (API), the application consists of 
 
 With regards to the maintenance of the application, we will use Azure Monitor and Azure Application insights to log potential errors that arise from the use of the application. In addition, an alert will be put in place to inform about possible DDoS attacks.
 
-1. _ **Software modelling** _
-  1. _Use Case and Sequential Model_
-  2. _Class model_
-  3. _Database modelling_
-2. _**Software Quality Assurance (SQA) requirements**_
+1. _**Software Quality Assurance (SQA) requirements**_
 
 The back end of the application has unit and functional tests implemented that in combination with the configured GitHub Workflow will ensure that the application will only deploy when they are passed. They consist in testing the API routes as well as the database models. The functional tests are the following:
 
