@@ -2,8 +2,6 @@
 
 ## Table of Contents
 
-## Table of Contents
-
 1. [Introduction](#1-introduction)
 2. [Constraints](#2-constraints)
 3. [General System Description](#3-general-system-description)
